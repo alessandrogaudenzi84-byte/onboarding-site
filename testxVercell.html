@@ -1,0 +1,346 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="it"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Onboarding Commerciali&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="Portale di onboarding per i commerciali con video, file Google e quiz."/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root{--bg:#f6f7f9;--text:#111;--muted:#6b7280;--card:#fff;--border:#e5e7eb;--brand:#4f46e5}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;margin:0;background:var(--bg);color:var(--text)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header{position:sticky;top:0;background:#fffcc0b0;background:#ffffffcc;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-bottom:1px solid var(--border)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.wrap{max-width:1100px;margin:0 auto;padding:16px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand{display:flex;gap:12px;align-items:center}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand img{height:34px;border-radius:6px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid{display:grid;grid-template-columns:1fr;gap:16px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(min-width:900px){.grid{grid-template-columns:260px 1fr}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card{background:var(--card);border:1px solid var(--border);border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.p16{padding:16px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.muted{color:var(--muted)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.chip{display:inline-block;padding:3px 10px;border:1px solid var(--border);border-radius:999px;font-size:12px;margin-left:8px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.module-btn{width:100%;text-align:left;padding:10px 12px;border-radius:12px;border:1px solid transparent}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.module-btn.active{background:#f3f4f6;border-color:var(--border)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.badge{display:inline-block;padding:3px 10px;border-radius:999px;border:1px solid var(--border);font-size:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.quiz-q{border:1px solid var(--border);border-radius:12px;padding:12px;margin:8px 0}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.opt{display:block;text-align:left;padding:8px 10px;border-radius:10px;border:1px solid var(--brand);margin-top:8px;cursor:pointer;background:#fff;color:#1f2937}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.opt.sel{background:var(--brand);color:#fff}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.iframe-169{position:relative;padding-top:56.25%}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.iframe-169 iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.iframe-4x3{position:relative;padding-top:75%}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.iframe-4x3 iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.center{display:flex;align-items:center;justify-content:center}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- React &amp; Babel (UMD) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://unpkg.com/react@18/umd/react.production.min.js"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://unpkg.com/@babel/standalone/babel.min.js"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- jwt-decode --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.jsdelivr.net/npm/jwt-decode@3/build/jwt-decode.min.js"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Google Identity Services --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://accounts.google.com/gsi/client" async defer&gt;&lt;/script&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="root" class="wrap" style="padding-top:24px"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script type="text/babel" data-presets="react"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const { useEffect, useMemo, useState } = React;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function AuthScreen({branding, note}){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>return (</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div className="center" style={{minHeight:"80vh"}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="card p16" style={{textAlign:"center",width:360}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;img src={branding.logoUrl} alt="logo"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h1 style={{margin:"12px 0 8px"}}&gt;{branding.siteTitle}&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="googleBtn" style={{display:"flex",justifyContent:"center",marginTop:8}}&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{note &amp;&amp; &lt;p className="muted" style={{fontSize:12,marginTop:8}}&gt;{note}&lt;/p&gt;}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function App(){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const config = {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sheetId: "1rO5Idb9kO4yf6EAz_KMr7VR_6ywJk8hxkkFdXjP-iZA",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>contentGid: "856993692",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>quizGid: "157049940",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>branding: { siteTitle: "Onboarding Commerciali", logoUrl: "logo.png" },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>auth: {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>enabled: true,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>googleClientId: "136641312284-61sep3i94n4pqtv9alc06prdo1gsq39h.apps.googleusercontent.com",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>allowedEmails: ["gaudenzialessandro3@gmail.com"], // aggiungi altre email qui</p>
+<p class="p1"><span class="Apple-converted-space">          </span>allowedDomains: [] // opzionale, es. ["tuaazienda.com"]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>quiz: { pass: 80 }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const [auth, setAuth] = useState({status:"checking", email:null});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const [raw, setRaw] = useState(null);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const [rawQuiz, setRawQuiz] = useState(null);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const [modules, setModules] = useState({});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const [order, setOrder] = useState([]);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const [activeModule, setActiveModule] = useState("");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const [quizState, setQuizState] = useState(()=&gt;{try{return JSON.parse(localStorage.getItem("onb_quiz_state")||"{}")}catch{return {}}});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>useEffect(()=&gt; localStorage.setItem("onb_quiz_state", JSON.stringify(quizState)), [quizState]);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// --- Google Login ---</p>
+<p class="p1"><span class="Apple-converted-space">      </span>useEffect(function(){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(!config.auth.enabled){ setAuth({status:"ok"}); return; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(!config.auth.googleClientId){ setAuth({status:"need-config"}); return; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function init(){</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if(!(window.google &amp;&amp; window.google.accounts &amp;&amp; window.google.accounts.id)) return;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>window.google.accounts.id.initialize({</p>
+<p class="p1"><span class="Apple-converted-space">            </span>client_id: config.auth.googleClientId,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>callback: function(resp){</p>
+<p class="p1"><span class="Apple-converted-space">              </span>try{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>var payload = jwt_decode(resp.credential);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>var email = String(payload.email||"").toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>var domain = email.includes("@") ? email.split("@")[1] : "";</p>
+<p class="p1"><span class="Apple-converted-space">                </span>var allowedEmails = (config.auth.allowedEmails||[]).map(e=&gt;String(e).toLowerCase());</p>
+<p class="p1"><span class="Apple-converted-space">                </span>var allowedDomains = (config.auth.allowedDomains||[]).map(e=&gt;String(e).toLowerCase());</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if(allowedEmails.length &amp;&amp; !allowedEmails.includes(email)) { setAuth({status:"denied", email}); return; }</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if(allowedDomains.length &amp;&amp; !allowedDomains.includes(domain)) { setAuth({status:"denied", email}); return; }</p>
+<p class="p1"><span class="Apple-converted-space">                </span>setAuth({status:"ok", email});</p>
+<p class="p1"><span class="Apple-converted-space">              </span>}catch(e){ console.error(e); setAuth({status:"error"}); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>});</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const btn = document.getElementById("googleBtn");</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if(btn) window.google.accounts.id.renderButton(btn, { type:"standard", theme:"outline", size:"large" });</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>init();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const t = setTimeout(init, 800); // doppio tentativo</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return ()=&gt;clearTimeout(t);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, []);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// --- Carica dati dal Google Sheet (GViz) ---</p>
+<p class="p1"><span class="Apple-converted-space">      </span>useEffect(function(){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const url = gid =&gt; `https://docs.google.com/spreadsheets/d/${config.sheetId}/gviz/tq?tqx=out:json&amp;gid=${gid}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>fetch(url(config.contentGid)).then(r=&gt;r.text()).then(t=&gt;setRaw(parseGViz(t))).catch(()=&gt;{});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(config.quizGid){</p>
+<p class="p1"><span class="Apple-converted-space">          </span>fetch(url(config.quizGid)).then(r=&gt;r.text()).then(t=&gt;setRawQuiz(parseGViz(t))).catch(()=&gt;{});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, []);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// --- Normalizza contenuti in moduli ---</p>
+<p class="p1"><span class="Apple-converted-space">      </span>useEffect(function(){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(!raw) return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const norm = s =&gt; String(s||"").normalize("NFD").replace(/\p{Diacritic}/gu,"").trim().toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const colsNorm = raw.cols.map(norm);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const findIdx = names =&gt; { for(const n of names){ const i=colsNorm.indexOf(norm(n)); if(i&gt;=0) return i; } return -1; };</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iMod = findIdx(["modulo","module","categoria","area"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iStep= findIdx(["step","passo","ordine","n","numero"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iTit = findIdx(["titolo","title","argomento"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iDesc= findIdx(["descrizione","description","contenuto","content","note"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iUrl = findIdx(["risorsa","link","url","resource","allegato"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iVid = findIdx(["video","youtube","drive video","registrazione"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iDur = findIdx(["durata","minuti","tempo"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iTags= findIdx(["tag","tags","etichette"]);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const items = raw.rows.map(r=&gt;({</p>
+<p class="p1"><span class="Apple-converted-space">          </span>module: r[iMod]||"Generale",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>step: parseFloat(String(r[iStep]||"")) || null,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>title: r[iTit]||"(Senza titolo)",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>description: r[iDesc]||"",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>resourceUrl: r[iUrl]||"",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>videoUrl: r[iVid]||"",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>duration: parseFloat(String(r[iDur]||"")) || null,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>tags: String(r[iTags]||"").split(/[,;#]/g).map(x=&gt;x.trim()).filter(Boolean)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>})).filter(x=&gt;x.module || x.title);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const grouped = {};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>for(const it of items) (grouped[it.module]=grouped[it.module]||[]).push(it);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Object.keys(grouped).forEach(k=&gt; grouped[k].sort((a,b)=&gt; (a.step||1e9)-(b.step||1e9) || String(a.title).localeCompare(b.title)));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const ord = Object.keys(grouped).sort();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setModules(grouped);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setOrder(ord);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(!activeModule &amp;&amp; ord.length) setActiveModule(ord[0]);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, [raw]);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// --- Prepara quiz per modulo ---</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const quizzes = useMemo(function(){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(!rawQuiz) return {};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const norm = s =&gt; String(s||"").normalize("NFD").replace(/\p{Diacritic}/gu,"").trim().toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const colsNorm = rawQuiz.cols.map(norm);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const findIdx = names =&gt; { for(const n of names){ const i=colsNorm.indexOf(norm(n)); if(i&gt;=0) return i; } return -1; };</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iMod = findIdx(["modulo","module","categoria"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iQ <span class="Apple-converted-space">  </span>= findIdx(["domanda","question"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iA <span class="Apple-converted-space">  </span>= findIdx(["a"]); const iB=findIdx(["b"]); const iC=findIdx(["c"]); const iD=findIdx(["d"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iCorr= findIdx(["corretta","correct","risposta"]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const iExpl= findIdx(["spiegazione","explanation"]);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const items = rawQuiz.rows.map(r=&gt;({</p>
+<p class="p1"><span class="Apple-converted-space">          </span>module: r[iMod]||"Generale",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>question: r[iQ]||"",</p>
+<p class="p1"><span class="Apple-converted-space">          </span>options: [r[iA],r[iB],r[iC],r[iD]].filter(Boolean),</p>
+<p class="p1"><span class="Apple-converted-space">          </span>correct: letterToIndex(String(r[iCorr]||"")),</p>
+<p class="p1"><span class="Apple-converted-space">          </span>explanation: r[iExpl]||""</p>
+<p class="p1"><span class="Apple-converted-space">        </span>})).filter(x=&gt;x.question &amp;&amp; x.options.length&gt;=2 &amp;&amp; x.correct!=null);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const g={}; for(const it of items) (g[it.module]=g[it.module]||[]).push(it); return g;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, [rawQuiz]);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(config.auth.enabled &amp;&amp; auth.status!=="ok"){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return &lt;AuthScreen branding={config.branding} note="Se non vedi il bottone Google, autorizza il dominio nelle Origini JavaScript o prova in una finestra in incognito." /&gt;;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const modQuizzes = quizzes[activeModule] || [];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const qState = quizState[activeModule] || { answers: Array(modQuizzes.length).fill(-1), score: null, passed: false };</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>function choose(i,j){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const next = {...quizState};</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const arr = (next[activeModule]?.answers || Array(modQuizzes.length).fill(-1)).slice();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>arr[i]=j; next[activeModule]={...(next[activeModule]||{}), answers: arr}; setQuizState(next);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>function submitQuiz(){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let ok=0; const answers=(quizState[activeModule]?.answers)||[];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>modQuizzes.forEach((q,i)=&gt;{ if(answers[i]===q.correct) ok++; });</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const pct = Math.round((ok*100)/modQuizzes.length);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const next={...quizState}; next[activeModule]={...(next[activeModule]||{}), score:pct, passed:pct&gt;=(config.quiz.pass||80)}; setQuizState(next);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>function resetQuiz(){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const next={...quizState}; next[activeModule]={ answers:Array(modQuizzes.length).fill(-1), score:null, passed:false }; setQuizState(next);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>return (</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div className="wrap brand"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;img src="logo.png" alt="logo"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div style={{fontWeight:700,fontSize:20}}&gt;{config.branding.siteTitle}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="muted" style={{fontSize:12}}&gt;Foglio: {shorten(config.sheetId)}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span className="chip"&gt;Public&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style={{marginLeft:"auto"}} className="muted"&gt;{auth.email || ""}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div className="wrap grid" style={{marginTop:16}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;aside className="card p16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div className="muted" style={{fontSize:12,marginBottom:8}}&gt;Moduli&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>{order.map(m=&gt;(</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button key={m} className={"module-btn "+(m===activeModule?"active":"")} onClick={()=&gt;setActiveModule(m)}&gt;{m}&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>))}</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div style={{marginTop:12}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="muted" style={{fontSize:12}}&gt;Foglio (anteprima)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div className="iframe-4x3" style={{marginTop:8}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;iframe src={`https://docs.google.com/spreadsheets/d/${config.sheetId}/preview`} title="Foglio Google"&gt;&lt;/iframe&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/aside&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;main className="card p16"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;h2 style={{marginTop:0}}&gt;{activeModule}&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>{(modules[activeModule]||[]).map((it,idx)=&gt;(</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;article key={idx} className="card p16" style={{marginBottom:12}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div style={{display:"flex",gap:8,alignItems:"center"}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span className="badge"&gt;{it.duration?("⏱ "+it.duration+" min"):"Step"}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>{it.tags.map(t=&gt;&lt;span key={t} className="badge"&gt;#{t}&lt;/span&gt;)}</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;h3 style={{margin:"8px 0"}}&gt;{it.step? (it.step+". "):""}{it.title}&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>{it.description &amp;&amp; &lt;p className="muted"&gt;{it.description}&lt;/p&gt;}</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>{renderMedia(it)}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/article&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>))}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>{modQuizzes.length&gt;0 &amp;&amp; (</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;section className="card p16" style={{marginTop:16}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;header style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 style={{margin:0}}&gt;Quiz — {activeModule}&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>{qState.score!=null &amp;&amp; (</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;span className="badge" style={{borderColor: qState.passed ? '#16a34a' : '#dc2626', color: qState.passed ? '#166534' : '#991b1b'}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Punteggio: {qState.score}% {qState.passed ? "✓ Superato" : "✗ Da riprovare"}</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>)}</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;/header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div style={{marginTop:8}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>{modQuizzes.map((q,i)=&gt;(</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;div key={i} className="quiz-q"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div style={{fontWeight:600}}&gt;{i+1}. {q.question}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>{q.options.map((opt,j)=&gt;(</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;button key={j} onClick={()=&gt;choose(i,j)} className={"opt "+((qState.answers||[])[i]===j?"sel":"")}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>{String.fromCharCode(65+j)}. {opt}</p>
+<p class="p1"><span class="Apple-converted-space">                          </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>))}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>{qState.score!=null &amp;&amp; q.explanation &amp;&amp; &lt;p className="muted" style={{marginTop:8}}&gt;&lt;b&gt;Spiegazione:&lt;/b&gt; {q.explanation}&lt;/p&gt;}</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>))}</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;div style={{display:"flex",gap:8,marginTop:8}}&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button className="opt" style={{borderColor:'var(--brand)'}} onClick={submitQuiz}&gt;Invia risposte&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button className="opt" onClick={resetQuiz}&gt;Azzera risposte&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>)}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Helpers</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function parseGViz(text){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const jsonText = text.substring(text.indexOf("{"), text.lastIndexOf("}")+1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const obj = JSON.parse(jsonText);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const cols = (obj.table?.cols||[]).map(c=&gt;String(c.label||""));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const rows = (obj.table?.rows||[]).map(r=&gt;(r.c||[]).map(c=&gt;c?c.v:""));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return {cols,rows};</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}catch(e){ console.error(e); return {cols:[],rows:[]}; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function youtubeId(u){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const url = new URL(u);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(url.hostname.includes("youtu.be")) return url.pathname.slice(1) || null;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(url.searchParams.get("v")) return url.searchParams.get("v");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const m = url.pathname.match(/\/embed\/([\w-]{6,})/);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return m?m[1]:null;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}catch{return null;}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function renderMedia(it){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const u = it.videoUrl || it.resourceUrl;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(!u) return null;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(/youtu\.be|youtube\.com/.test(u)){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const id = youtubeId(u);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const src = id ? ("https://www.youtube.com/embed/"+id) : u;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return &lt;div className="iframe-169"&gt;&lt;iframe src={src} title="YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen/&gt;&lt;/div&gt;;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const m = u.match(/drive\.google\.com\/file\/d\/([A-Za-z0-9_-]+)/);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(m){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const src = "https://drive.google.com/file/d/"+m[1]+"/preview";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return &lt;div className="iframe-169"&gt;&lt;iframe src={src} title="Drive video"/&gt;&lt;/div&gt;;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(/docs\.google\.com\/.+\/d\//.test(u)){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const src = u.replace(/\/edit.*$/,"/preview");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return &lt;div className="iframe-169"&gt;&lt;iframe src={src} title="Documento"/&gt;&lt;/div&gt;;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>return &lt;a className="muted" target="_blank" href={u}&gt;Apri risorsa&lt;/a&gt;;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function shorten(s){ if(!s) return ""; return s.length&gt;18 ? s.slice(0,15)+"…" : s; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function letterToIndex(s){ const m=String(s||"").trim().toLowerCase(); const map={a:0,b:1,c:2,d:3}; return (m in map)?map[m]:null; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const root = ReactDOM.createRoot(document.getElementById('root'));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>root.render(&lt;App/&gt;);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
